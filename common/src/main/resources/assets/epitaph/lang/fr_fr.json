@@ -1,0 +1,15 @@
+{
+  "epitaph.title.loop": "Itération #%d",
+  "epitaph.actionbar.next": "Prochaine itération dans ",
+  "epitaph.actionbar.info": "  |  Itération #%d  |  %d itération(s)",
+  "epitaph.countdown.subtitle": "Tout se rejoue",
+  "epitaph.command.started": "Itération lancée.",
+  "epitaph.command.stopped": "Itération arrêtée.",
+  "epitaph.command.cleared": "Toutes les itérations ont été oubliées, on repart de l'itération 1.",
+  "epitaph.command.pickup.state": "Les itérations ramassent les objets au sol : %s",
+  "epitaph.command.pickup.on": "activé",
+  "epitaph.command.pickup.off": "désactivé",
+  "epitaph.command.pickup.enabled": "Les itérations ramassent désormais les objets qu'elles croisent.",
+  "epitaph.command.pickup.disabled": "Les itérations ne ramassent plus les objets qu'elles croisent.",
+  "epitaph.command.status": "Itération : %s"
+}

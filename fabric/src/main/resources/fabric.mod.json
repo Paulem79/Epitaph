@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "epitaph",
+  "version": "${version}",
+  "name": "Epitaph",
+  "description": "${description}",
+  "authors": [
+    {
+      "name": "Paulem",
+      "contact": {
+        "homepage": "https://paulem.net"
+      }
+    }
+  ],
+  "contact": {
+    "homepage": "https://modrinth.com/project/epitaph-timeloop",
+    "sources": "https://github.com/Paulem79/Epitaph",
+    "issues": "https://github.com/Paulem79/Epitaph/issues"
+  },
+  "license": "CC-BY-NC-4.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.paulem.epitaph.fabric.FabricEpitaph"
+    ],
+    "voicechat": [
+      "net.paulem.epitaph.common.voice.EpitaphVoicechatPlugin"
+    ]
+  },
+  "mixins": [
+    "epitaph.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "*",
+    "minecraft": "${minecraft}",
+    "java": "${java}",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "voicechat": "*"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "epitaph.title.loop": "Iteration #%d",
+  "epitaph.actionbar.next": "Nächste Iteration in ",
+  "epitaph.actionbar.info": "  |  Iteration #%d  |  %d Iteration(en)",
+  "epitaph.countdown.subtitle": "Alles wiederholt sich",
+  "epitaph.command.started": "Iteration gestartet.",
+  "epitaph.command.stopped": "Iteration gestoppt.",
+  "epitaph.command.cleared": "Alle Iterationen wurden vergessen, es geht wieder bei Iteration 1 los.",
+  "epitaph.command.pickup.state": "Iterationen sammeln herumliegende Gegenstände ein: %s",
+  "epitaph.command.pickup.on": "an",
+  "epitaph.command.pickup.off": "aus",
+  "epitaph.command.pickup.enabled": "Iterationen sammeln jetzt Gegenstände ein, auf die sie treffen.",
+  "epitaph.command.pickup.disabled": "Iterationen sammeln keine Gegenstände mehr ein, auf die sie treffen.",
+  "epitaph.command.status": "Iteration: %s"
+}

@@ -1,0 +1,17 @@
+name: Epitaph
+version: ${version}
+main: net.paulem.epitaph.paper.PaperEpitaph
+description: ${description}
+author: Paulem
+website: https://paulem.net
+api-version: '1.21.9'
+folia-supported: false
+softdepend: [voicechat]
+commands:
+  epitaph:
+    description: Control the iterations
+    usage: /epitaph <start|stop|clear|reset|status|pickup [on|off]>
+    permission: epitaph.admin
+permissions:
+  epitaph.admin:
+    default: op

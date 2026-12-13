@@ -1,0 +1,15 @@
+{
+  "epitaph.title.loop": "Iteration #%d",
+  "epitaph.actionbar.next": "Next iteration in ",
+  "epitaph.actionbar.info": "  |  Iteration #%d  |  %d iteration(s)",
+  "epitaph.countdown.subtitle": "Everything plays again",
+  "epitaph.command.started": "Iteration started.",
+  "epitaph.command.stopped": "Iteration stopped.",
+  "epitaph.command.cleared": "Every iteration was forgotten, starting again from iteration 1.",
+  "epitaph.command.pickup.state": "Iterations picking up stray items: %s",
+  "epitaph.command.pickup.on": "on",
+  "epitaph.command.pickup.off": "off",
+  "epitaph.command.pickup.enabled": "Iterations now pick up the items they come across.",
+  "epitaph.command.pickup.disabled": "Iterations no longer pick up the items they come across.",
+  "epitaph.command.status": "Iteration: %s"
+}
