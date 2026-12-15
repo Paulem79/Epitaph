@@ -7,7 +7,7 @@ repositories {
 }
 
 dependencies {
-    compileOnly("com.google.code.gson:gson:2.11.0")
+    compileOnly("com.google.code.gson:gson:2.15.0")
     // Provided by Simple Voice Chat, optional
     compileOnly("de.maxhenkel.voicechat:voicechat-api:${property("voicechat_api_version")}")
 }
